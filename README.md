@@ -78,7 +78,7 @@ flowchart LR
 
 ### Setup
 ```bash
-git clone <GITHUB_REPO_URL>
+git clone https://github.com/Anstishsahana/wealthpilot.git
 cd wealthpilot
 pip install -r requirements.txt
 ```

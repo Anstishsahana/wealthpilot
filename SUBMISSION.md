@@ -1,11 +1,11 @@
 # WealthPilot — Technical Submission Report
 
 - **Candidate Name:** Anstish Sahana
-- **Roll Number:** `<ROLL_NUMBER>`
+- **Roll Number:** 2023503056
 - **Institution:** Madras Institute of Technology, Anna University
 - **Problem:** PS5 – Autonomous Portfolio Management System.
-- **GitHub Repository URL:** `<GITHUB_REPO_URL>`
-- **Commit Hash:** `<COMMIT_HASH>`
+- **GitHub Repository URL:** https://github.com/Anstishsahana/wealthpilot
+- **Commit Hash:** `220ae5053193d7646a4e8c1c1280461848256c7e` (core codebase)
 
 ---
 
