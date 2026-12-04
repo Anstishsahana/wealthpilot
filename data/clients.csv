@@ -1,0 +1,51 @@
+client_id,client_name,initial_investment,risk_profile,investment_objective,max_permitted_risk,investment_restrictions
+CLI-001,Aarav Sharma,250000,Moderate,Balanced Growth,0.125,none
+CLI-002,Meera Nair,180000,Conservative,Capital Preservation,0.075,no_equities
+CLI-003,Rohan Deshmukh,520000,Aggressive,Aggressive Growth,0.165,none
+CLI-004,Priya Venkataraman,320000,Conservative,Steady Income,0.080,min_cash_25
+CLI-005,Vikram Malhotra,450000,Moderate,Balanced Growth,0.130,max_equity_40
+CLI-006,Ananya Iyer,140000,Conservative,Capital Preservation,0.070,max_equity_20;min_cash_25
+CLI-007,Siddharth Kulkarni,680000,Aggressive,Long-Term Wealth Accumulation,0.175,no_bonds
+CLI-008,Kavya Krishnan,210000,Moderate,Income and Growth,0.120,min_cash_20
+CLI-009,Arjun Chatterjee,390000,Aggressive,Aggressive Growth,0.160,max_equity_70
+CLI-010,Neha Agarwal,120000,Conservative,Capital Preservation,0.075,none
+CLI-011,Karthik Subramanian,840000,Moderate,Balanced Growth,0.135,none
+CLI-012,Divya Menon,95000,Conservative,Steady Income,0.080,no_equities
+CLI-013,Aditya Joshi,610000,Aggressive,Long-Term Wealth Accumulation,0.170,none
+CLI-014,Sneha Reddy,275000,Moderate,Income and Growth,0.125,max_equity_50
+CLI-015,Rahul Verma,160000,Conservative,Capital Preservation,0.075,max_equity_20
+CLI-016,Pooja Bhatia,430000,Moderate,Balanced Growth,0.130,none
+CLI-017,Nikhil Banerjee,750000,Aggressive,Aggressive Growth,0.175,none
+CLI-018,Ishita Kapoor,110000,Conservative,Steady Income,0.070,min_cash_25
+CLI-019,Varun Rao,360000,Moderate,Balanced Growth,0.120,min_cash_20
+CLI-020,Tanvi Sengupta,580000,Aggressive,Long-Term Wealth Accumulation,0.165,no_bonds
+CLI-021,Devansh Gupta,200000,Conservative,Capital Preservation,0.080,none
+CLI-022,Riya Mukherjee,490000,Moderate,Income and Growth,0.130,none
+CLI-023,Pranav Hegde,920000,Aggressive,Aggressive Growth,0.175,max_equity_70
+CLI-024,Shreya Pillai,155000,Conservative,Steady Income,0.075,no_equities
+CLI-025,Harshvardhan Patel,310000,Moderate,Balanced Growth,0.125,max_equity_40
+CLI-026,Aditi Saxena,230000,Conservative,Capital Preservation,0.080,none
+CLI-027,Kunal Choudhary,640000,Aggressive,Long-Term Wealth Accumulation,0.165,none
+CLI-028,Nandini Sundaram,410000,Moderate,Income and Growth,0.125,none
+CLI-029,Manish Tiwari,85000,Conservative,Capital Preservation,0.070,max_equity_20;min_cash_25
+CLI-030,Sanya Mirchandani,540000,Aggressive,Aggressive Growth,0.170,min_cash_20
+CLI-031,Gaurav Kulkarni,295000,Moderate,Balanced Growth,0.130,max_equity_50
+CLI-032,Swati Deshpande,175000,Conservative,Steady Income,0.080,none
+CLI-033,Yashwant Reddy,720000,Aggressive,Long-Term Wealth Accumulation,0.175,none
+CLI-034,Bhavna Nambiar,260000,Moderate,Income and Growth,0.120,none
+CLI-035,Tarun Malhotra,130000,Conservative,Capital Preservation,0.075,min_cash_25
+CLI-036,Aishwarya Shenoy,470000,Moderate,Balanced Growth,0.135,none
+CLI-037,Abhishek Bansal,810000,Aggressive,Aggressive Growth,0.170,no_bonds
+CLI-038,Lakshmi Narayanan,195000,Conservative,Steady Income,0.080,no_equities
+CLI-039,Saurabh Gokhale,340000,Moderate,Balanced Growth,0.125,min_cash_20
+CLI-040,Deepika Venugopal,600000,Aggressive,Long-Term Wealth Accumulation,0.165,none
+CLI-041,Vivek Khurana,245000,Conservative,Capital Preservation,0.075,max_equity_20
+CLI-042,Pallavi Chakraborty,385000,Moderate,Income and Growth,0.130,none
+CLI-043,Akash Rajagopal,510000,Moderate,Balanced Growth,0.125,max_equity_40
+CLI-044,Shruti Venkatesh,165000,Conservative,Steady Income,0.080,none
+CLI-045,Rishabh Jain,890000,Aggressive,Aggressive Growth,0.175,none
+CLI-046,Kriti Bose,280000,Moderate,Income and Growth,0.120,none
+CLI-047,Mayank Srivastava,420000,Moderate,Balanced Growth,0.130,max_equity_50
+CLI-048,Anjali Srinivasan,145000,Conservative,Capital Preservation,0.075,min_cash_25
+CLI-049,Dhruv Mehta,665000,Aggressive,Long-Term Wealth Accumulation,0.160,max_equity_70
+CLI-050,Meghna Balasubramanian,335000,Moderate,Income and Growth,0.125,none
